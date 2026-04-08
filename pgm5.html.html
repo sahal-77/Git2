@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Selectors</title>
+    <style>
+        /* Pseudo Classes */
+        a:hover {
+            color: rgb(38, 255, 0);
+        }
+
+        input:focus {
+            border: 2px solid blue;
+        }
+
+        /* Pseudo Elements */
+        h2::first-letter {
+            font-size: 30px;
+            color: red;
+        }
+        p::before {
+            content: "👉🏻";
+            color: rgb(255, 127, 127);
+        }
+
+        p::after {
+            content: " ✔";
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Pseudo Selectors</h2>
+
+<a href="#">Hover over this link</a><br><br>
+
+<input type="text" placeholder="Click here"><br><br>
+
+<p>This is a paragraph example.</p>
+
+</body>
+</html>

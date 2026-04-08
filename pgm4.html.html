@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>W3Schools Navbar Clone</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #282A35;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      color: #04AA6D;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a,
+    .nav-right a {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .nav-links a:hover,
+    .nav-right a:hover {
+      color: #04AA6D;
+    }
+
+    .nav-right {
+      display: flex;
+    }
+  </style>
+
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">W3Schools</div>
+
+  <div class="nav-links">
+    <a href="#">Tutorials</a>
+    <a href="#">Exercises</a>
+    <a href="#">Certificates</a>
+    <a href="#">Services</a>
+  </div>
+
+  <div class="nav-right">
+    <a href="#">Sign In</a>
+  </div>
+</nav>
+
+</body>
+</html>
